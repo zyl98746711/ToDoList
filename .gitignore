@@ -174,4 +174,11 @@ node_modules/
 dist/
 npm-debug.log
 yarn-error.log
+backend/target
+backend/.mvn
+backend/backend.iml
+.idea
+.vscode
+
+
 
