@@ -179,6 +179,8 @@ backend/.mvn
 backend/backend.iml
 .idea
 .vscode
+uploads/
+.qoder/
 
 
 
